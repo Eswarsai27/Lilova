@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Page</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+        margin: 0;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 900px;
+        margin: 30px auto;
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .item-box {
+        display: flex;
+        gap: 20px;
+        background: #fafafa;
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        border: 1px solid #eee;
+    }
+
+    .summary {
+        margin-top: 20px;
+        border-top: 2px solid #eee;
+        padding-top: 15px;
+    }
+
+    .summary div {
+        display: flex;
+        justify-content: space-between;
+        margin: 8px 0;
+    }
+
+    .total {
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    .payment-options {
+        margin-top: 30px;
+        padding: 15px;
+        background: #fafafa;
+        border: 1px solid #eee;
+        border-radius: 10px;
+    }
+
+    .option-box {
+        background: white;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+    }
+
+    input[type="radio"] {
+        transform: scale(1.2);
+    }
+
+    .upi-input {
+        background: #fff;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        margin-top: 10px;
+    }
+
+    .upi-input input {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    form {
+        margin-top: 25px;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 10px;
+    }
+
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        margin-top: 5px;
+    }
+
+    .pay-btn {
+        width: 100%;
+        background:black;
+        padding: 15px;
+        color: white;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        margin-top: 20px;
+        cursor: pointer;
+    }
+    .pay-btn a{
+        color: white;
+        text-decoration: none;
+        font-weight: 800;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Payment Page</h2>
+
+    <!-- Item Section -->
+    <div class="item-box">
+        <img src="https://www.westside.com/cdn/shop/files/301032459DESSERTTAUPE_1.jpg?v=1759216900&width=493" width="100">
+        <div>
+            <h4>Mens Ethnicwear Brown Relaxed-Fit Cotton-Blend Short Kurta</h4>
+            <p>Size: M</p>
+            <p>₹ 1899</p>
+        </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="summary">
+        <div><span>Subtotal</span><span>₹ 1899</span></div>
+        <div><span>Delivery</span><span>₹40</span></div>
+        <div><span>Tax</span><span>₹20</span></div>
+        <div class="total"><span>Total</span><span>₹1959</span></div>
+    </div>
+
+    <!-- Payment Options -->
+    <div class="payment-options">
+
+        <h3>Select Payment Method</h3>
+
+        <label class="option-box">
+            <input type="radio" name="pay" checked>
+            <span>Debit / Credit Card</span>
+        </label>
+
+        <label class="option-box">
+            <input type="radio" name="pay">
+            <span>Google Pay (GPay)</span>
+        </label>
+
+        <label class="option-box">
+            <input type="radio" name="pay">
+            <span>PhonePe</span>
+        </label>
+
+        <label class="option-box">
+            <input type="radio" name="pay">
+            <span>Paytm UPI</span>
+        </label>
+
+        <!-- UPI ID INPUT -->
+        <div class="upi-input">
+            <label>Enter UPI ID</label>
+            <input type="text" placeholder="example@oksbi">
+        </div>
+
+        <label class="option-box">
+            <input type="radio" name="pay">
+            <span>Pay Later (Simpl / LazyPay)</span>
+        </label>
+    </div>
+
+    <!-- Card Details -->
+    <form class="payment-options">
+        <h3>Card Details</h3>
+
+        <label>Name on Card</label>
+        <input type="text" placeholder="Your Name">
+
+        <label>Card Number</label>
+        <input type="text" placeholder="1111 2222 3333 4444">
+
+        <label>Expiry</label>
+        <input type="text" placeholder="MM/YY">
+
+        <label>CVV</label>
+        <input type="password" placeholder="***">
+
+        <button class="pay-btn"><a href="Success.html">Pay Now</a></button>
+    </form>
+
+</div>
+
+</body>
+</html>

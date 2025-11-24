@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lilova</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="shortcut icon" href="Ecv final.jpg" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/065766fb5b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+    <img src="Ecv final.jpg" alt="shop" width="50px">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#men & women collection">Men & Women</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#kids collection">Kids</a>
+        </li>
+        <!-- <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Payment
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Cod</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li> -->
+        <li class="nav-item">
+          <a class="nav-link" href="#beauty" tabindex="-1" aria-disabled="true">Beauty</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#home" tabindex="-1" aria-disabled="true">Home</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2 w-275" type="search" placeholder="🔍  Search" aria-label="Search">
+      </form>
+      <a href="index.html"><button class="btn btn-danger">Log Out</button></a>
+      <img src="https://cdn-icons-png.flaticon.com/128/13369/13369080.png" alt="" width="20px" class="list"><span>Wishlist</span>
+      <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart-eed150.svg" alt=""><span>Cart</span>
+    </div>
+  </div>
+</nav>
+<!-- carousel -->
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://images.pexels.com/photos/2240789/pexels-photo-2240789.jpeg?cs=srgb&dl=pexels-jbigallery-2240789.jpg&fm=jpg" class="d-block w-100" alt="..." height="350px">
+    </div>
+    <div class="carousel-item">
+      <img src="https://media.istockphoto.com/id/1421867557/photo/fashion-photo-of-handsome-young-couple-posing-in-sunglasses-personal-accessories.jpg?s=612x612&w=0&k=20&c=eCCntDE0TJNlvqyVXnPstcpuemnXwFx0jk5TC9S-4LI=" class="d-block w-100" alt="..." height="350px">
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.freepik.com/free-photo/shop-clothing-clothes-shop-hanger-modern-shop-boutique_1150-8886.jpg?semt=ais_incoming&w=740&q=80" class="d-block w-100 " alt="..." height="350px">
+    </div>
+    <div class="carousel-item">
+      <img src="https://media.istockphoto.com/id/1300966679/photo/young-handsome-man-in-classic-suit-over-the-lake-background.jpg?s=612x612&w=0&k=20&c=SiGc4kc1L8mK-LIGSuRzPj-UHtBY2ov5knFuzDy9hzc=" class="d-block w-100" alt="..." height="350px">
+    </div>
+    <div class="carousel-item">
+      <img src="https://cdn.pixabay.com/photo/2016/11/29/05/44/woman-1867608_1280.jpg" class="d-block w-100" alt="..." height="350px">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div> 
+
+<!-- men and women collection -->
+<section class="sec2">
+  <section class="sec1" id="mens & women collection">
+    <p>Men's Wear</p><br>
+    <div class="box1">
+    <a href="Men_Ethenic.html"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251003/DG7k/68dfad698bfb9009ac4fa40d/-473Wx593H-702352259-black-MODEL2.jpg" alt="" width="150px" height="150px"></a>
+    <h5>Ethenic Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="Men_Western.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jacket/h/i/e/l-no-910-denim-sblj-17-linaria-original-imah7kzha9zzuj6z.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Western Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="Mens_Foot wear.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/p/2/n/-original-imahd2zjc9ghz3zq.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Foot Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="Mens_Accessories.html"><img src="https://images.stockcake.com/public/9/6/1/961caa91-5403-4764-8e61-f27e9ef3df58_large/elegant-accessories-display-stockcake.jpg" alt="" width="150px " height="150px"></a>
+    <h5>Accessories</h5>
+  </div>
+  </section>
+  <!-- women Wear -->
+   <section class="sec1" id="men & women collection">
+    <p>Women Wear</p><br>
+    <div class="box1">
+    <a href="Wome_Ethnic Wear.html"><img src="https://images.pexels.com/photos/19956039/pexels-photo-19956039.jpeg" alt="" width="150px" height="150px"></a>
+    <h5>Ethenic Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="western.html"><img src="https://images.pexels.com/photos/9187280/pexels-photo-9187280.jpeg" alt="" width="150px" height="150px"></a>
+    <h5>Western Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="Women_accessories.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJfOn6dDfoMnxtm65_TNtgCtLHXhax6V9YlkdPXU5wbCQzisp0J5UB3RxYOd1fG0YptoI&usqp=CAU" alt="" width="150px" height="150px"></a>
+    <h5>Accessories</h5>
+    </div>
+    <div class="box1">
+    <a href="Women_foot_Wear.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/sandal/g/r/t/3-4shhl209-36-tryme-purple-original-imahexggevpjwtz9.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Foot Wear</h5>
+  </div>
+  </section>
+  <img src="https://rukminim1.flixcart.com/www/1060/1560/promos/26/09/2023/6c3c5fe2-c236-4fa2-8d97-595e1e01da01.jpg?q=60" alt="" width="400px" height="490px" class="shop">
+</section>
+
+<!-- Kids Collection -->
+<section class="sec2">
+  <section class="sec1" id="kids collection">
+    <p>Boys Collection</p> <br> 
+    <div class="box1">
+    <a href="kidstop.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shirt/t/2/7/13-14-years-821-cloud-kids-original-imaheyazmbg59f4h.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Top Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="kidsbottom.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/v/r/k/6-7-years-mkl-z-ryzora-collection-original-imahgvehf5shb856.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Bottom Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="kidsfootwear.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kids-shoe/e/v/5/13c-8189-crazyly-original-imahfkrpugmf6khp.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Foot Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="kidsaccessories.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6kBuBzPS251srjQQzHWZB6vzfvfdfIzANyYzIMF-E6TOQe1u0qTIVgTsy-Y1D2MzWS6g&usqp=CAU" alt="" width="150px" height="150px"></a>
+    <h5>Accessories</h5>
+  </div>
+  </section>
+  <!-- kids girl wear -->
+   <section class="sec1">
+    <p>Girls Collection</p> <br>
+    <div class="box1">
+    <a href="kidsgirltopwear.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kids-dress/q/i/i/6-7-years-27644370-sangria-original-imahhgxgwzkjzymd.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Tops & dresses</h5>
+    </div>
+    <div class="box1">
+    <a href="kidsgirlbottomwear.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kids-apparel-combo/o/w/u/4-5-years-ds-11-ds-dresses-original-imagtpgtf4tsku3d.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Bottom Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="kidsgirlfootwear.html"><img src="https://rukminim2.flixcart.com/image/400/400/xif0q/kids-shoe/x/d/7/1-prnt6k-happu-collection-original-imaghh9hbnhmqsnr.jpeg?q=50" alt="" width="150px" height="150px"></a>
+    <h5>Foot Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="kidsgirlaccessories.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/hair-accessory/n/i/n/korean-fancy-bling-lady-girls-women-kids-hair-accessories-04-pcs-original-imaggyg2j9jxzbsn.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Accessories</h5>
+  </div>
+  </section>
+  <img src="https://image2url.com/images/1762941285617-4c5251fa-7b91-4876-98a6-34e949e0797e.jpg" alt="" width="400px" height="490px" class="shop">
+</section>
+
+<!-- Beauty and home -->
+<section class="sec2">
+  <section class="sec1" id="beauty">
+    <p>Men's Grooming</p><br>
+    <div class="box1">
+    <a href="Men_Perfumes.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/perfume/i/x/q/-original-imahggewyzaypnjg.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Perfumes</h5>
+    </div>
+    <div class="box1">
+    <a href="Men_Skin_care.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgYqwLThJ8K5hy-j954qQ5nM-QEHsBUGLB6w&s" alt="" width="150px" height="150px"></a>
+    <h5>Skin Care</h5>
+    </div>
+    <div class="box1">
+    <a href="Men_Grooming.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/trimmer/9/i/a/-original-imahfuzwrcv97cgk.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Grooming </h5>
+    </div>
+    <div class="box1">
+    <a href="menshairandbcare.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjY9GEaLY_IuJbWS46hlk6RZwl0BfXj8WzTg&s" alt="" width="150px" height="150px"></a>
+    <h5>Hair and Beard care</h5>
+  </div>
+  </section>
+
+  <!-- beauty ladies -->
+  <section class="sec1">
+    <p>Beauty</p><br>
+    <div class="box1">
+    <a href="Make_up.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301026301001_1_800x.jpg?v=1753858695" alt="" width="150px" height="150px"></a>
+    <h5>Make Up</h5>
+    </div>
+    <div class="box1">
+    <a href="perfumes.html"><img src="https://www.westside.com/cdn/shop/files/2050028763157_3.jpg?v=1743090365&width=493" alt="" width="150px" height="150px"></a>
+    <h5>Perfumes</h5>
+    </div>
+    <div class="box1">
+    <a href="Skin_Care.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301038193001_1_800x.jpg?v=1760090381" alt="" width="150px" height="150px"></a>
+    <h5>Skin Care</h5>
+    </div>
+    <div class="box1">
+    <a href="StylingTools.html"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/hair-dryer/a/m/u/hp8100-60-philips-original-imahe5qsqbhq3gxc.jpeg?q=70" alt="" width="150px" height="150px"></a>
+    <h5>Styling Tools</h5>
+  </div>
+  </section>
+
+  <!-- home essentials -->
+   <section class="sec1" id="home">
+    <p>Home Eccentials</p><br>
+    <div class="box1">
+    <a href="Living.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/300972649001_1_800x.jpg?v=1723805045" alt="" width="150px" height="150px"></a>
+    <h5>Living</h5>
+    </div>
+    <div class="box1">
+    <a href="kitchen.html"><img src="https://i.pinimg.com/1200x/49/76/c0/4976c0f18ada14d774e130d18cf673dc.jpg" alt="" width="150px" height="150px"></a>
+    <h5>Kitchen</h5>
+    </div>
+    <div class="box1">
+    <a href="bed.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301030781004_1_800x.jpg?v=1759128861" alt="" width="150px" height="150px"></a>
+    <h5>Bed</h5>
+    </div>
+    <div class="box1">
+    <a href="Bathroom.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301029650001_1_800x.jpg?v=1761833914" alt="" width="150px" height="150px"></a>
+    <h5>Bath</h5>
+  </div>
+  </section>
+</section>
+
+<!-- baby care -->
+<section class="sec1 two" id="home">
+    <p>Baby Care</p><br>
+    <div class="box1">
+    <a href="babyboy.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/Boy_Visual_Filter.png?v=1760507669" alt="" width="150px" height="150px"></a>
+    <h5>Baby Boy</h5>
+    </div>
+    <div class="box1">
+    <a href="babygirl.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/Gir_Visual_Filter.png?v=1760507454" alt="" width="150px" height="150px"></a>
+    <h5>Baby Girl</h5>
+    </div>
+    <div class="box1">
+    <a href="babyfootwear.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301034681UNBLEACHED_1_800x.jpg?v=1760015240" alt="" width="150px" height="150px"></a>
+    <h5>Foot Wear</h5>
+    </div>
+    <div class="box1">
+    <a href="baby_accessories.html"><img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/Acessories_Visual_Filter.png?v=1760507742" alt="" width="150px" height="150px"></a>  
+    <h5>Accessories</h5>
+  </div>
+  </section>
+
+<a href="#"><button style="width: 100%;background-color: #dddbdb;border: 1px solid white; font-weight: bold;">Back To Top</button></a>
+<!-- Footer -->
+<section id="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-6 col-md-4 col-lg-3 d-flex flex-column">
+        <a href="#"><h4>ABOUT</h4></a>
+        <a href="#">Contact Us</a>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Lilova Stories</a>
+        <a href="#">Press</a>
+        <a href="#">Corporate Information</a>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 d-flex flex-column">
+        <a href="#"><h4>References</h4></a>
+        <a href="#">Flipkart</a>
+        <a href="#">Myntra</a>
+        <a href="#">Westside</a>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3 d-flex flex-column">
+        <a href="#"><h4>Help</h4></a>
+        <a href="#">Cancellation & Returns</a>
+        <a href="#">Payment</a>
+        <a href="#">Shipping</a>
+        <a href="#">FAQ</a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 d-flex flex-column">
+        <a href="#"><h4>Consumer Policy</h4></a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cancellation & Returns</a>
+        <a href="#">Security</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
